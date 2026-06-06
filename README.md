@@ -11,6 +11,7 @@ This repository contains my implementations of various Data Structures and Algor
 - Queues
 - Trees
 - Graphs
+- Strings
 
 ## Author
 
