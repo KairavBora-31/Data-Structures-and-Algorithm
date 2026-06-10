@@ -13,6 +13,12 @@ This repository contains my implementations of various Data Structures and Algor
 - Graphs
 - Strings
 
+## Programming Language 
+
+- C
+
 ## Author
 
 Kairav Bora
+
+
